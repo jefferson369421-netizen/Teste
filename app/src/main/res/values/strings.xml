@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Transferências</string>
+    <string name="nav_dashboard">Início</string>
+    <string name="nav_conference">Conferência</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_reports">Relatórios</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="cd_app_logo">Logotipo do aplicativo Transferências</string>
+    <string name="cd_nav_icon">Ícone de navegação</string>
+    <string name="stage_one_badge">Estrutura Base • Etapa 1</string>
+</resources>

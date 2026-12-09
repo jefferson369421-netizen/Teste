@@ -1,0 +1,6 @@
+{
+  "name": "Transferências",
+  "description": "Aplicativo nativo de conferência de transferências de mercadorias, leitor de códigos de barras, auditoria e exportação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
